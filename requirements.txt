@@ -1,0 +1,15 @@
+# Core deep learning and data manipulation
+pandas==2.3.1
+numpy
+torch==2.7.1
+
+# Machine learning utilities
+scikit-learn==1.7.0
+tqdm
+
+# Plotting
+matplotlib==3.10.3
+
+# Special installation - must be installed via conda
+# conda install -c conda-forge scikit-surprise
+scikit-surprise
